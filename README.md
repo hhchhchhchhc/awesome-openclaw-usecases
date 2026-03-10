@@ -1,0 +1,88 @@
+# Awesome OpenClaw Usecases
+
+按真实工作流整理的 OpenClaw 中文资源索引，覆盖：
+
+- 入门教程
+- 搜索配置
+- 部署与成本优化
+- 内容增长
+- 交易投研
+- 编码协同
+- 资料索引
+- 变现案例
+
+在线导航页：
+
+- [OpenClaw 专栏](https://ai-tool.indevs.in/openclaw/)
+
+## 入门总览
+
+- [全网最全！OpenClaw 从 0 到 1 上手教程](https://aaf55djl41.feishu.cn/wiki/KjOcwVDA1igN0hkL5a0cflQonlc)
+- [OpenClaw 从“发现机会”到“产品上线”全程 AI 协同](https://aaf55djl41.feishu.cn/wiki/TTJvwnMFMiOMwTkmHnRcGh31ngg)
+- [从前端到 AI 编程：16 个会自我进化的 OpenClaw 员工](https://my.feishu.cn/wiki/UDzSwItbZi57y6k533achvyun1b?from=from_copylink)
+
+## 搜索配置
+
+- [OpenClaw 搜索工作流](https://my.feishu.cn/docx/A59kdcwuGogSAex12YPcvHCbn5g?from=from_copylink)
+- 可优先尝试的搜索路线：
+  - Brave
+  - Tavily
+  - Exa / You.com
+  - multi-search-engine skill
+
+## 部署与成本优化
+
+- [OpenClaw 官网](https://openclaw.ai)
+- [0 元领养专属“小龙虾”OpenClaw](https://linux.do/t/topic/1702573)
+- 阿里云 Coding Plan
+- [腾讯 CNB：Fork 即可一键启动](https://cnb.cool/Bring/AGI/Moltbot-Clawdbot-OpenClaw/)
+- [一键部署 OpenClaw，免费使用 MiniMax-M2.5、GLM-5 大模型，并接入飞书](https://uc387d0m3r.feishu.cn/wiki/Y73OwLa8miV61IkAGLpc4byxnDb)
+- [OpenClaw 太烧 token，我搭建了中转站](https://my.feishu.cn/wiki/RmH0wTqL6i4faKkrejicSPeXnFc)
+- [云服务器跑 OpenClaw，浏览器自动化怎么搞？](https://nodewalk.feishu.cn/docx/M4oldXDAjoeM1LxQPzbcQl6hnlg)
+- [OpenClaw 免费资源大全](https://ai-tool.indevs.in/free/search/)
+
+## 内容增长
+
+- [公众号躺更神器：读对标、写文、配图、入草稿箱](https://pa23ntdf1gf.feishu.cn/wiki/Gj9TwqLXVipURikiKpzcLpDkn6e)
+- [4 个频道，1.3M 订阅，2 亿播放：一个碳基 API 与两个硅基员工的 YouTube 矩阵运营实录](https://vcn55ni4prkd.feishu.cn/docx/VDqPdF1zeoTHx4x4V84cG49JnIg)
+- [如何让龙虾自动写出爆款短剧的剧本](https://rcn71rsvb3w5.feishu.cn/wiki/Ws9YwPxW8ilulNkKBGscbG1Xnac)
+- [终于，我把 OpenClaw 加 Seed2.0 Skills 做 AI 漫剧搞定](https://my.feishu.cn/docx/Al7Rd43WCoD7DIxBMkSciEYLnfh)
+- [Xiaohongshu Skills](https://github.com/white0dew/XiaohongshuSkills)
+- [28 个跨境电商数字员工](https://mp.weixin.qq.com/s/_k7_7Zbh2ibesvwg8yltfg?click_id=39)
+- [飞书 10 岗位生产力核爆](https://mp.weixin.qq.com/s/8BkDww5Sg3AXK-HD3BA3oQ)
+
+## 交易投研
+
+- [OpenClaw Skills 自动筛选潜力股票](https://x.com/AYi_AInotes/status/2027677868285915390)
+- [如何让你的 OpenClaw 接入 A 股数据，实现 24 小时股票分析自由](https://mp.weixin.qq.com/s/YK5JJ-Lmu522w6EcVHtuwg)
+- [用 OpenClaw 盯盘推特交易大 V：自动抓取、翻译、信号提醒](https://geekbang.feishu.cn/wiki/S3Slwj8r4iyDQdkZi1Vc7gL7n6g)
+- [Polymarket 自动驾驶：自动化模拟交易](https://github.com/AlexAnys/awesome-openclaw-usecases-zh/blob/main/usecases/polymarket-autopilot.md)
+
+## 编码协同
+
+- [飞书 OpenClaw 调用 Codex 编写代码](https://my.feishu.cn/wiki/NmE5wyTcliXPpPkIqXPcIoOincg?from=from_copylink)
+- [从前端到 AI 编程：16 个会自我进化的 OpenClaw 员工](https://my.feishu.cn/wiki/UDzSwItbZi57y6k533achvyun1b?from=from_copylink)
+- [从机会发现到产品上线](https://aaf55djl41.feishu.cn/wiki/TTJvwnMFMiOMwTkmHnRcGh31ngg)
+
+## 变现案例
+
+- [TrustMRR OpenClaw 公开收入榜](https://trustmrr.com/special-category/openclaw)
+- [Awesome OpenClaw 最佳用例合集（英文）](https://github.com/hesamsheikh/awesome-openclaw-usecases)
+- [Awesome OpenClaw 最佳用例合集（中文）](https://github.com/AlexAnys/awesome-openclaw-usecases-zh/tree/main)
+- [OpenClaw 产品生态和 27 个平均万刀月收入的赚钱产品拆解](https://ai-tool.indevs.in/openclaw/)
+- [OpenClaw 睡后收入秘籍：5 个小白也能上手的躺赚方案](https://mp.weixin.qq.com/s/Yf2aQ3_BVSx6hz5Yz7dyEw)
+
+## Tardis Data
+
+如果你在用 OpenClaw 做量化、市场监控、回测或高频数据链路，Tardis Data 是一个值得单独关注的配套资源。
+
+- [TARDIS 数据低价获取指南](https://ai-tool.indevs.in/quant/tardis-data-guide/)
+- 覆盖期权、期货、现货数据
+- 适合研究、回测、信号验证和生产环境数据补全
+
+## 资料索引
+
+- [OpenClaw 专栏总入口](https://ai-tool.indevs.in/openclaw/)
+- [OpenClaw 免费资源大全](https://ai-tool.indevs.in/free/search/)
+- [官方英文用例库](https://github.com/hesamsheikh/awesome-openclaw-usecases)
+- [中文用例库](https://github.com/AlexAnys/awesome-openclaw-usecases-zh/tree/main)

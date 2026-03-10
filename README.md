@@ -30,12 +30,39 @@
 
 ## 搜索配置
 
+搜索配置不是“可有可无”的附属项，它直接决定 OpenClaw 会不会查资料、能不能核实信息、能不能跟踪时效变化。
+
+为什么 Web Search 关键：
+
+- 搜索配置对了，OpenClaw 才更像“会搜、会判、会引用”的执行代理。
+- 如果搜索没配好，很多工作流会退化成只会复述已有上下文，无法主动补事实、补来源、补最新信息。
+- 对内容增长、交易投研、竞品分析、产品研究这几类场景，搜索能力通常不是加分项，而是底层能力。
+
+默认选型建议：
+
+- 有卡且追求兼容性：优先 Brave Search API
+- 不想绑卡、想零门槛起步：优先 Tavily
+- 想继续压低成本：Exa、You.com、OpenRouter + Perplexity 都值得试
+- 想做容灾和补盲：multi-search-engine skill
+
+几条最值得先试的路线：
+
+- Brave
+  速度快，结构化结果好，社区常提每月约 2000 次免费，但通常要绑卡。
+- Tavily
+  社区常提每月约 1000 次免费，不绑卡，对 Agent 友好，开箱即用。
+- Exa / You.com
+  更偏语义搜索和赠送额度思路，适合继续压低成本。
+- multi-search-engine skill
+  适合把多个搜索源拼起来，做容灾、补盲和结果交叉验证。
+
+实操工作流入口：
+
 - [OpenClaw 搜索工作流](https://my.feishu.cn/docx/A59kdcwuGogSAex12YPcvHCbn5g?from=from_copylink)
-- 可优先尝试的搜索路线：
-  - Brave
-  - Tavily
-  - Exa / You.com
-  - multi-search-engine skill
+
+备注：
+
+- 上面提到的免费额度来自社区常见经验，适合做选型参考，不建议把配额当长期承诺。
 
 ## 部署与成本优化
 

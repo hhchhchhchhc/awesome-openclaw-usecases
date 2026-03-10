@@ -72,17 +72,76 @@
 - [OpenClaw 产品生态和 27 个平均万刀月收入的赚钱产品拆解](https://ai-tool.indevs.in/openclaw/)
 - [OpenClaw 睡后收入秘籍：5 个小白也能上手的躺赚方案](https://mp.weixin.qq.com/s/Yf2aQ3_BVSx6hz5Yz7dyEw)
 
-## Tardis Data
-
-如果你在用 OpenClaw 做量化、市场监控、回测或高频数据链路，Tardis Data 是一个值得单独关注的配套资源。
-
-- [TARDIS 数据低价获取指南](https://ai-tool.indevs.in/quant/tardis-data-guide/)
-- 覆盖期权、期货、现货数据
-- 适合研究、回测、信号验证和生产环境数据补全
-
 ## 资料索引
 
 - [OpenClaw 专栏总入口](https://ai-tool.indevs.in/openclaw/)
 - [OpenClaw 免费资源大全](https://ai-tool.indevs.in/free/search/)
 - [官方英文用例库](https://github.com/hesamsheikh/awesome-openclaw-usecases)
 - [中文用例库](https://github.com/AlexAnys/awesome-openclaw-usecases-zh/tree/main)
+
+## Tardis Data 重点宣传
+
+如果你在用 OpenClaw 做量化、市场监控、回测、盘口研究、信号验证或高频数据链路，Tardis Data 这一块应该单独重点看，不要只把它当成“顺手的数据资源”。
+
+在线完整指南：
+
+- [TARDIS 数据低价获取指南](https://ai-tool.indevs.in/quant/tardis-data-guide/)
+
+为什么现在更需要 TARDIS 数据：
+
+- 中低频策略更容易被宏观环境放大波动，不确定性越来越强。
+- 高频策略虽然竞争激烈，但衰减通常更慢，仍然可以积累可持续的执行护城河。
+- 只要你还在做撮合、盘口、成交级别研究，对高质量历史与实时市场数据的需求就不会弱。
+
+TARDIS 能解决什么：
+
+- 覆盖期权、期货、现货三类数据。
+- 同时支持历史回放和实时接入。
+- 适合研究、回测、信号验证和生产环境数据补全。
+
+我们现在提供的能力：
+
+- 三个 Tardis API：期权、期货、现货，各交易所数据都有。
+- Solo 每月 1200 美元档位能力，对应年费价值约十万人民币。
+- 合约、现货、期权所有历史数据和实时数据都可覆盖，最高档位 API 可直接批量下载。
+
+套餐结构：
+
+- 单次下载少量数据：100 元
+  适合只拿少量样本或做一次性验证。
+- 定制链接每日更新：100 元/月起
+  适合少量数据日更，不再自己维护下载链路。
+- 整月租用高档 API：1500 元/月
+  适合大量历史数据需求或团队型下载。
+
+Deribit / Binance 特价数据：
+
+- Deribit 期权所有币种数据：
+  - 1T 一年 200 元
+  - 2T 两年 350 元
+  - 3T 三年 480 元
+- Binance 合约 BTC 全历史约 2T 多数据：300 元
+- Binance 现货 BTC 全历史数据：180 元
+
+联系方式与领取：
+
+- 微信号：`15180066256`
+  用于付费和获取数据。
+- 微信号：`dreamsjtuai`
+- 微信号：`a13479004101`
+  通过付款截图可领取本人 1000 美金购买的 crypto 高频课程和代码。
+
+宣传图与二维码：
+
+Tardis 介绍图：
+
+![Tardis 数据介绍图 1](assets/tardis/00.jpg)
+![Tardis 数据介绍图 2](assets/tardis/11.jpg)
+![Tardis 数据介绍图 3](assets/tardis/33.jpg)
+
+微信群二维码：
+
+- 群聊：AI超级个体效率工具分享群4
+- 说明：二维码 7 天内有效，过期后需要重新更新
+
+![AI超级个体效率工具分享群4](assets/tardis/44.jpg)

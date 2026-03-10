@@ -1,5 +1,12 @@
 # Awesome OpenClaw Usecases
 
+## 微信群
+
+- 群聊：AI超级个体效率工具分享群4
+- 说明：二维码 7 天内有效，过期后需要重新更新
+
+![AI超级个体效率工具分享群4](assets/tardis/44.jpg)
+
 按真实工作流整理的 OpenClaw 中文资源索引，覆盖：
 
 - 入门教程
@@ -138,10 +145,3 @@ Tardis 介绍图：
 ![Tardis 数据介绍图 1](assets/tardis/00.jpg)
 ![Tardis 数据介绍图 2](assets/tardis/11.jpg)
 ![Tardis 数据介绍图 3](assets/tardis/33.jpg)
-
-微信群二维码：
-
-- 群聊：AI超级个体效率工具分享群4
-- 说明：二维码 7 天内有效，过期后需要重新更新
-
-![AI超级个体效率工具分享群4](assets/tardis/44.jpg)
